@@ -1,12 +1,13 @@
 # COMP3009 - 大数据导论
 <!-- TOML-META: repo_type="normal" -->
 
-大数据导论课程资料。
+## 授课教师
 
-## 大数据导论考勤情况说明
-<!-- TOML-SECTION: title="大数据导论考勤情况说明" -->
+<!-- TOML-LECTURERS: part="items" -->
+- 叶允明
+<!-- TOML-LECTURERS: part="summary" -->
 
-<!-- TOML-ITEM: id="item-大数据导论考勤情况说明-1" -->
+<!-- TOML-ITEM: id="lecturers-summary-1" -->
 
 2023年9月11日，计算机学院发布加强考勤的通知。大数据导论的第1、2次课早于该通知，因此从第3次课开始计入考勤。大数据导论共14次课，最低考勤要求为5次。
 
@@ -21,10 +22,10 @@
 
 需要注意的是，课堂小测**并非**2023年秋季因考勤要求而新增的环节；2022年秋季的大数据导论也有课堂小测。
 
-## 实验与作业
-<!-- TOML-SECTION: title="实验与作业" -->
+## 学习建议
+<!-- TOML-SECTION: title="学习建议" -->
 
-<!-- TOML-ITEM: id="item-实验与作业-1" -->
+<!-- TOML-ITEM: id="item-学习建议-1" -->
 
 大作业：
 
